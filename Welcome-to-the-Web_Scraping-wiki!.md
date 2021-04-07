@@ -6,12 +6,12 @@ Jesús Antonio Blay Tamarit
 
 ## En este proyecto se incluyen los siguientes archivos: 
 
-README.md (pequeña introducción al proyecto)
-README_images (Imagenes utilizadas para el README.md) 
-main.py (script para la obtención del dataset) 
-hometogo.csv (dataset obtenido con la ejecución de main.py) 
-proyecto.pdf (detalle del proyecto y proceso de obtención de nuestro dataset) 
-LICENSE 
+* README.md (pequeña introducción al proyecto)
+* README_images (Imagenes utilizadas para el README.md) 
+* main.py (script para la obtención del dataset) 
+* hometogo.csv (dataset obtenido con la ejecución de main.py) 
+* proyecto.pdf (detalle del proyecto y proceso de obtención de nuestro dataset) 
+* LICENSE 
 
 ## 1. Contexto. 
 
