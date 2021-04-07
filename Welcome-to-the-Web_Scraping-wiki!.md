@@ -29,5 +29,6 @@ Para ello hemos escrapeado la url:
 https://www.hometogo.com/search/5460aea910151?adults=2&arrival=2021-05-31&duration=6&maxPricePerNight=175EUR
 
 ## 4. Representación gráfica
-![Process Flow](https://github.com/ElisabethUoc/Web_Scraping/issues/1#issue-852642791)
+![Process Flow](https://user-images.githubusercontent.com/80647481/113910475-29ce1080-97d9-11eb-95df-555714261400.PNG)
+
 ## 5. 
