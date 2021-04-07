@@ -1,8 +1,8 @@
 # Proyecto Web_Scraping y proceso de obtención del dataset hometogo.csv
 ## Proyecto realizado por:
 
-Elisabeth Anna López Simpson 
-Jesús Antonio Blay Tamarit 
+* Elisabeth Anna López Simpson 
+* Jesús Antonio Blay Tamarit 
 
 ## En este proyecto se incluyen los siguientes archivos: 
 
