@@ -29,6 +29,39 @@ Para ello hemos escrapeado la url:
 https://www.hometogo.com/search/5460aea910151?adults=2&arrival=2021-05-31&duration=6&maxPricePerNight=175EUR
 
 ## 4. Representación gráfica
-![Process Flow](https://user-images.githubusercontent.com/80647481/113910475-29ce1080-97d9-11eb-95df-555714261400.PNG)
+![Process Flowchart](https://user-images.githubusercontent.com/80647481/113911333-2ab37200-97da-11eb-97b8-82121975e364.png)
 
-## 5. 
+## 5. Contenido
+
+Tras realizar el escraping a la url especificada y valorar la información que nos interesa de cada inmueble, nos quedamos con los campos que se detallan a continuación, por ser la información que encontramos relevante para después comparar y filtrar entre todos los inmuebles disponibles que integran el dataset obtenido.  
+
+Hay que tener en cuenta, qué dada nuestra finalidad, así como el tipo de portal y su contenido, el dataset obtenido contiene todos aquellos inmuebles que se encuentran disponibles en el momento de la búsqueda (ejecución del script main.py), pero que podrían no estar ya disponibles en un muy breve espacio de tiempo si los inmuebles son alquilados por terceros.  
+
+Los campos o atributos de interés de nuestro dataset son los siguientes: 
+
+name: nombre o descripción con la que el propietario publica el inmueble. 
+price: precio para el periodo de selección (en nuestro caso del 31/05 al 6/06). 
+location: localización del inmueble. 
+rating: puntuación media obtenida por el inmueble a partir de sus valoraciones 
+important_info: se incluye la característica más destacada; el literal ‘Free cancellation’ en los casos en los que esta opción está disponible para el inmueble o la valoración media sobre 5 en su defecto. 
+specifications: descripción y características generales del inmueble. 
+link: enlace al inmueble dentro de la web de hometogo, conservando los criterios de búsqueda. 
+
+## 6. Agradecimientos
+
+## 7. Inspiracion
+
+## 8. Licencia
+
+Hemos añadido en el repositorio el fichero LICENSE para especificar la licencia que aplica a todo el repositorio. Optamos por una licencia “Released Under CC BY-SA 4.0” para apoyar el uso de datos abiertos y también para animar a la eventual actualización del script main.py en caso de que fuese necesario debido a la actualización o modificación de la página hometogo.com. 
+
+La licencia escogida aplica igualmente al dataset incluido en este repositorio, hometogo.csv, de manera que cualquier usuario es libre de compartir - copiar y redistribuir el material en cualquier medio o formato- y de Adaptar - remezclar, transformar y construir a partir del material para cualquier propósito, incluso comercialmente-, bajo los siguientes términos: 
+
+Attribution - Se debe dar crédito de manera adecuada, brindar un enlace a la licencia, e indicar si se han realizado cambios. Puede hacerse en cualquier forma razonable, pero no de forma tal que sugiera que el usuario o su uso tienen el apoyo de la licenciante. 
+
+ShareAlike - Si se remezcla, transforma o crea a partir del material, debe distribuirse su contribución bajo la misma licencia original. 
+
+## 9. Código.  
+
+Cómo se ha indicado, el dataset hometogo.csv se ha obtenido a partir de la ejecución del script de Python main.py, incluido en este repositorio. Asmismo, publicamos el dataset en formato CSV en Zenodo (obtención del DOI) con una breve descripción. [Zenodo](https://zenodo.org/record/4670287#.YG3yGegzaUl)
+
