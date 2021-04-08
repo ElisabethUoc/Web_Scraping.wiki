@@ -92,7 +92,7 @@ ShareAlike - Si se remezcla, transforma o crea a partir del material, debe distr
 ## 9. Código.  
 
 El código puede encontrarse en este repositorio "main.py".
-El fichero CSV puede encontrarse también en el prepositorio "hometogo.csv" o en [Zenodo](https://zenodo.org/record/4671950#.YG7R7OgzaUk)
+El fichero CSV puede encontrarse también en el repositorio "hometogo.csv" o en [Zenodo](https://zenodo.org/record/4671950#.YG7R7OgzaUk)
 
 En este proyecto, ambos contribuyentes hemos participado en:
 
