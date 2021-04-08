@@ -1,0 +1,1 @@
+Proyecto Realizado para la asignatura "M2.851 - Tipología y ciclo de vida de los datos aula 1" impartida por la UOC como parte del master de Data Science
